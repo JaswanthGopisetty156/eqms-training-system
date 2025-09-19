@@ -1,0 +1,20 @@
+{
+  "name": "eqms-training-app",
+  "version": "1.0.0",
+  "description": "QMS Training Management Application",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "start:server": "cd server && npm start",
+    "start:client": "cd client && npm start",
+    "seed": "cd server && npm run seed"
+  },
+  "keywords": ["qms", "training", "management", "react", "node", "mongodb"],
+  "author": "QMS Development Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
